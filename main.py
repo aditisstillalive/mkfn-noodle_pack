@@ -20,9 +20,9 @@ Pick: 5 - one move, a pan and two minutes, and it changes the whole bowl.
 import os
 
 TEXT = (
-    # Pass 2: exact measure and a pale-gold cue (darker goes bitter) for practicality.
-    "Fry four sliced garlic cloves in two tablespoons of oil until pale gold, then pour "
-    "it still crackling over the finished bowl so the broth turns nutty and fragrant."
+    # Pass 3 (review): one-pack quantities; "sizzling garlic oil" names the one upgrade.
+    "Fry two sliced garlic cloves in a tablespoon of oil until pale gold, then pour the "
+    "sizzling garlic oil over the finished bowl so the broth turns nutty and fragrant."
 )
 LIMIT = 180
 
