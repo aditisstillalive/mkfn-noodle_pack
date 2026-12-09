@@ -20,7 +20,8 @@ Pick: 5 - one move, a pan and two minutes, and it changes the whole bowl.
 import os
 
 TEXT = (
-    "Fry four sliced garlic cloves in two spoons of oil until just golden, then pour "
+    # Pass 2: exact measure and a pale-gold cue (darker goes bitter) for practicality.
+    "Fry four sliced garlic cloves in two tablespoons of oil until pale gold, then pour "
     "it still crackling over the finished bowl so the broth turns nutty and fragrant."
 )
 LIMIT = 180
